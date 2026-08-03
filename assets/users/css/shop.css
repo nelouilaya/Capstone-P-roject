@@ -1,0 +1,101 @@
+/*
+Template Name: Star Resto
+File: Layout CSS
+Author: TemplatesOnWeb
+Author URI: https://www.templateonweb.com/
+Licence: <a href="https://www.templateonweb.com/license">Website Template Licence</a>
+*/
+
+/*********************shop****************/
+.detail_2 .nav-tabs .nav-link.active {
+    border-color: #F5C332 #F5C332 #fff;
+    color: #fff;
+    background: #F5C332;
+    font-weight: bold;
+}
+
+.detail_2 .nav-tabs .nav-link {
+    padding: 15px 30px;
+    color: #333;
+    border-color: #f5ecd1 #f5ecd1 #fff;
+}
+
+.detail_2 .nav-tabs .nav-link:hover {
+    border-color: #F5C332 #F5C332 #fff;
+    color: #fff;
+    background: #F5C332;
+}
+
+.detail_2 .nav-tabs {
+    border-color: #f5ecd1;
+}
+
+/*********************shop_end****************/
+
+
+@media screen and (max-width : 767px) {
+    .dish_2i1m3 h6 {
+        text-align: center;
+    }
+
+    .detail_1r {
+        margin-top: 15px;
+    }
+
+    .dish_2i1m2il h5 {
+        font-size: 16px;
+    }
+
+    .detail_1ri1il {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .detail_1ri2 .button {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .detail_2 .nav-tabs .nav-link {
+        padding: 15px 15px;
+        font-size: 14px;
+        border-color: #F5C332 #F5C332 #F5C332;
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+
+    .homeil {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .testim_1 {
+        margin-top: 0 !important;
+    }
+}
+
+@media (min-width:576px) and (max-width:767px) {
+    .detail_2 .nav-tabs .nav-link {
+        padding: 15px 30px;
+        color: #333;
+        border-color: #f5ecd1 #f5ecd1 #fff;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+}
+
+@media (min-width:768px) and (max-width:991px) {
+    .detail_1l img {
+        min-height: 450px;
+    }
+
+    .detail_1r .dish_2i1m2il h5 {
+        font-size: 14px !important;
+    }
+}
+
+@media (min-width:992px) and (max-width:1200px) {
+    .detail_1r .dish_2i1m2il h5 {
+        font-size: 16px !important;
+    }
+}
